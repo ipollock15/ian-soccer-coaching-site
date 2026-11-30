@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "jzyuP8jxMXokGTVMxkxg3"
+uri = "file://client/public/coach-ian-pollock-opengraph.jpg"
+type = "image"
+title = "Coach Ian Open Graph image"
+description = "The requested image copied into the public folder."
+logical_id = "66b40d79-edc9-4a41-b75d-41f74eb2119c"
+content_hash = "sha256:74af50ea81854af96f9b2781bd9d7beaf7d42b75c2160923649cea6b4febd776"
+size = 115075
+mtime_ms = 1796068926725
+storage_uri = "gcs://replit-rams-assets-spock/rams/assets/repl:cf6396e6-8095-4efd-a700-47d8f839befd/66b40d79-edc9-4a41-b75d-41f74eb2119c/e47b76c0-4237-4532-9562-a67298852f75"
+storage_version_token = "1796068937175631"
+content_type = "image/jpeg"
